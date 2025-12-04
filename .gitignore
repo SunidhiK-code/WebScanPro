@@ -1,0 +1,25 @@
+# Scan output files
+*.csv
+*.html
+*.json
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE settings
+.vscode/
+.idea/
+
+# PDF files
+pdfs/
+
+# OS files
+.DS_Store
+Thumbs.db
